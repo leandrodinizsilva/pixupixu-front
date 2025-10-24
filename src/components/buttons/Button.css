@@ -1,0 +1,29 @@
+.btn-borderless {
+  color: #532E80;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  font-size: 32px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.btn-borderless::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #AA5AAA;
+  transition: width 0.3s ease;
+}
+
+.btn-borderless:hover {
+  color: #AA5AAA;
+}
+
+.btn-borderless:hover::after {
+  width: 100%;
+}

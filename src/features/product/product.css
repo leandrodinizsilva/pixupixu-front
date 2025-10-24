@@ -1,0 +1,36 @@
+.productContainer {
+    display: flex;
+    flex-flow: row;
+    width: 48%;
+    margin-bottom: 2em;
+    border-radius: 20px;
+    background-color: #F7F0FF;
+    box-shadow: 2.5px 5px #D4C8D4;
+}
+
+.productDContainer {
+  font-size: 20px;
+  display: flex;
+  flex-flow: column;
+  width: 100%;
+}
+
+.productDName {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.productDDesc {
+
+}
+
+.productDCrust {
+
+}
+
+.productDPrice {
+  align-self: flex-end;
+  margin-top: auto;
+  font-weight: bold;
+  padding-right: 10px;
+}
